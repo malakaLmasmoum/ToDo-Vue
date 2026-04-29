@@ -33,6 +33,8 @@ const addTodo = () => {
 		editable: false,
 		createdAt: new Date().getTime()
 	})
+	input_content.value=''
+	input_category.value=null
 }
 
 const removeTodo = (todo) => {
@@ -116,6 +118,7 @@ onMounted(() => {
 					</div>
 
 					<div class="actions">
+						
 						<button class="delete" @click="removeTodo(todo)">Delete</button>
 					</div>
 				</div>
